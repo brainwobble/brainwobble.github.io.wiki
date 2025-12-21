@@ -11,6 +11,7 @@ This page defines the exact structure expected in both JSON files.
 ✅ Contributed Sites Schema
 
 Identical to the official schema.
+
 ✅ Example of a Valid Entry
 
 ```json
