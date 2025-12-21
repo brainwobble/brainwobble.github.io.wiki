@@ -19,3 +19,36 @@ Each service must follow this structure:
   "tags": ["category1", "category2"]
 }
 ```
+
+✅ Rules for Good Entries
+
+    Use clear, concise descriptions
+
+    Only include genuinely free services
+
+    Avoid affiliate links or monetized redirects
+
+    Use lowercase tags
+
+    Keep tags simple and relevant
+
+✅ Validating Your JSON
+
+Before submitting:
+
+    Use a validator like https://jsonlint.com
+
+    Ensure the file ends with ]
+
+    Ensure there are no trailing commas
+
+✅ Common Mistakes to Avoid
+
+    Missing closing brackets
+
+    Empty files (must contain [])
+
+    Capitalization mismatches in filenames
+
+    Using smart quotes instead of normal quotes
+
