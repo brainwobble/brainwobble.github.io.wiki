@@ -1,6 +1,6 @@
 📘 Home Page (Overview)
 
-Welcome to the Trustworthy Free Services Directory — a curated list of genuinely free, safe, and reliable online tools. This project exists to help people quickly find high‑quality services without ads, scams, or dark‑pattern traps.
+Welcome to spidah services — a curated list of genuinely free, safe, and reliable online tools. This project exists to help people quickly find high‑quality services without ads, scams, or dark‑pattern traps.
 ✅ What This Project Does
 
     Collects trustworthy free tools across categories like productivity, privacy, creativity, and utilities.
