@@ -1,4 +1,4 @@
-# Trustworthy Free Services Directory
+# spidah services Directory
 
 ## 📘 Overview
 - [Home](Home)
