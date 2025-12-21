@@ -11,4 +11,11 @@ Both files contain an array of service objects.
 ✅ JSON Entry Template
 
 Each service must follow this structure:
-json
+```json
+{
+  "name": "Service Name",
+  "url": "https://example.com",
+  "description": "Short explanation of what the service does.",
+  "tags": ["category1", "category2"]
+}
+```
