@@ -36,8 +36,7 @@ Each service must follow this structure:
 
 Before submitting:
 
-    Use a validator like [jsonlint](https://jsonlint.com)
-
+    Use a validator like https://jsonlint.com
     Ensure the file ends with ]
 
     Ensure there are no trailing commas
