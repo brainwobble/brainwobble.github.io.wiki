@@ -3,6 +3,7 @@
 This section explains how the site works internally so future maintainers can extend it.
 ✅ Project Structure
 <img width="790" height="263" alt="image" src="https://github.com/user-attachments/assets/bf0f1f2a-6398-42a7-ab91-ea2d7d9d0c21" />
+
 ✅ How Data Loads
 
     JavaScript fetches both JSON files.
