@@ -22,4 +22,4 @@ Identical to the official schema.
   "tags": ["free", "pre-installed", "games", "Steam"]
 }
 ```
-be sure to add a comma ad the end bracket (},) if youre entering a submission that isnt the bottom one
+be sure to add a comma at the end bracket (},) if youre entering a submission that isnt the bottom one
