@@ -18,7 +18,7 @@ Fix: Validate with JSONLint.
 
 ✅ Script Not Loading
 
-    Check <script src="scripts.js"></script>
+    Check <script src="script.js"></script>
 
     Ensure filename matches exactly
 
