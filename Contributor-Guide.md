@@ -17,8 +17,9 @@ Each service must follow this structure:
   "url": "https://example.com",
   "description": "Short explanation of what the service does.",
   "tags": ["category1", "category2"]
-},
+}
 ```
+be sure to add a comma at the end bracket (},) if youre entering a submission that isnt the bottom one
 
 ✅ Rules for Good Entries
 
